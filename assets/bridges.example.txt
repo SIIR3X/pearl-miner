@@ -1,0 +1,17 @@
+# WebTunnel bridges, one per line (a Tor "Bridge" line, with or without the
+# leading "Bridge" keyword). Lines without "webtunnel" and a "url=https://..."
+# field are ignored, as are comments and blank lines.
+#
+# This file is only an example of the format: the values below are not real
+# bridges. Get your own from https://bridges.torproject.org/ (choose the
+# "webtunnel" transport), save them as assets/bridges.txt (not tracked by Git)
+# and do not publish them: a bridge that becomes public gets blocked.
+#
+# Used by:
+#   - the development build of the miner, with PEARL_TOR_BUNDLE (path set by
+#     PEARL_BRIDGES, default assets/bridges.txt);
+#   - the Windows build and the Linux distributable build, which embed
+#     assets/bridges.txt in the executable. A bridges.txt file next to the
+#     executable, or --bridges FILE on Linux, replaces the embedded list.
+#
+# webtunnel [2001:db8::1]:443 0123456789ABCDEF0123456789ABCDEF01234567 url=https://bridge.example/secret-path ver=0.0.3

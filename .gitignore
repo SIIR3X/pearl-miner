@@ -1,0 +1,45 @@
+# Build trees and outputs
+build/
+build*/
+out/
+Testing/
+*.o
+*.a
+*.obj
+*.lib
+*.exe
+*.pdb
+*.cubin
+*.cubin.status
+*.cuasm
+*.ptx
+*.stamp
+gztest.gz
+gztest.ref
+# Hand-SASS cubin exported for the Windows and distributable builds (generated, not shipped)
+kernels/
+
+# Private WebTunnel bridges (see assets/bridges.example.txt)
+assets/bridges.txt
+torbundle/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# Rust oracle: build directory and the (not shipped) official Pearl checkout
+tools/oracle/target/
+tools/oracle/pearl
+
+# Local configuration (wallet / account, proxy): never versioned, see .env.example
+.env
+.env.*
+!.env.example
+
+# Tool caches and profiles
+__pycache__/
+*.pyc
+*.ncu-rep
+*.nsys-rep
+*.sqlite
